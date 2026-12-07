@@ -1,0 +1,12 @@
+# Phase 1.5: plumbing check of every method on the Kolmogorov flow (minutes, not a result).
+# Short episodes (T = 10) and tiny budgets: checks that training runs, evaluation works,
+# nothing goes NaN, and the CSV rows / checkpoints are written.
+experiment: phase15_kolmo_smoke
+env: {name: kolmo, preset: local, episode_steps: 10, penalty_type: l1, penalty: 0.1}
+budget: 400
+evals: 2
+seeds: [0]
+runs:
+  ppo:  {method: ppo,  agent: {num_steps: 25}}
+  td3:  {method: td3,  agent: {learning_starts: 160}}
+  bptt: {method: bptt, agent: {horizon: 10, grad_consistency: true}}

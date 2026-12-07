@@ -1,0 +1,12 @@
+# Phase 1A (Q2 reference timescale): Lyapunov / predictability / decorrelation time.
+# Output: results/phase1/{separation,autocorr,physics}_local.csv  -> figures/phase1_physics.py
+preset: local
+conditions: [zero, best_constant]   # best_constant needs results/phase1/baselines.csv first
+reference_T: 50                     # which episode length's best constant to use
+penalty_type: l1
+perturbation: 1.0e-10               # relative size of the twin-run perturbation
+separation_time: 80                 # time units to follow the twin runs
+fit_range: [1.0e-8, 1.0e-3]         # relative distances used for the exponential fit
+predict_threshold: 0.1              # "unpredictable" once the twins differ by 10%
+autocorr_time: 200                  # time units of the single run for autocorrelation
+autocorr_max_lag: 30                # lags saved to CSV

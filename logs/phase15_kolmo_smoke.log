@@ -1,0 +1,15 @@
+[phase15_kolmo_smoke/ppo_s0] ppo: 2 iterations x 200 sim steps = 400 (budget 400), 2 evals  agent={'num_envs': 8, 'num_steps': 25, 'update_epochs': 10, 'num_minibatches': 4, 'lr': 0.0003, 'anneal_lr': True, 'gamma': 0.95, 'gae_lambda': 0.95, 'clip_eps': 0.2, 'vf_coef': 0.5, 'ent_coef': 0.0, 'max_grad_norm': 0.5, 'hidden': (64, 64), 'critic_hidden': (64, 64), 'init_log_std': -0.5, 'reward_scale': 1.0}
+  step        0  eval tke 1.050 effort 0.009 return -10.505
+  step      200  train ret    -11.02  eval tke 1.046 effort 0.063 return -10.525  action_mag 0.475 policy_std 0.605  [17s train]
+  step      400  train ret    -10.97  eval tke 1.047 effort 0.064 return -10.535  action_mag 0.461 policy_std 0.605  [33s train]
+  done: 400 sim steps, 33s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_kolmo_smoke/ppo_s0.pkl
+[phase15_kolmo_smoke/td3_s0] td3: 50 iterations x 8 sim steps = 400 (budget 400), 2 evals  agent={'num_envs': 8, 'num_steps': 1, 'utd': 1, 'buffer_size': 100000, 'batch_size': 256, 'learning_starts': 160, 'lr_policy': 0.0003, 'lr_critic': 0.0003, 'gamma': 0.95, 'tau': 0.005, 'expl_noise': 0.1, 'policy_noise': 0.2, 'noise_clip': 0.5, 'policy_delay': 2, 'hidden': (64, 64), 'critic_hidden': (256, 256), 'reward_scale': 1.0}
+  step        0  eval tke 1.051 effort 0.018 return -10.533
+  step      200  train ret    -11.07  eval tke 1.086 effort 0.640 return -11.500  action_mag 0.48 q_mean -0.978  [17s train]
+  step      400  train ret    -11.27  eval tke 1.065 effort 0.272 return -10.921  action_mag 0.486 q_mean -1.33  [34s train]
+  done: 400 sim steps, 34s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_kolmo_smoke/td3_s0.pkl
+[phase15_kolmo_smoke/bptt_s0] bptt: 5 iterations x 80 sim steps = 400 (budget 400), 2 evals  agent={'num_envs': 8, 'horizon': 10, 'lr': 0.001, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval tke 1.049 effort 0.009 return -10.495
+  step      160  train ret     -9.86  eval tke 1.042 effort 0.075 return -10.498  grad_norm 0.407 grad_cos 0.954 action_mag 0.0208  [71s train]
+  step      400  train ret     -9.96  eval tke 1.031 effort 0.122 return -10.428  grad_norm 0.463 grad_cos 0.97 action_mag 0.0416  [178s train]
+  done: 400 sim steps, 178s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_kolmo_smoke/bptt_s0.pkl

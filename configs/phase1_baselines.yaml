@@ -1,0 +1,10 @@
+# Phase 1B (Q3, Q4, Q5): zero action and best constant action for every episode length.
+# Output: results/phase1/baselines.csv, results/phase1/search_local_l1.csv -> figures/phase1_baselines.py
+preset: local
+penalty_type: l1
+penalty: 0.1
+episode_steps: [25, 50, 100, 200]
+search_flows: 8          # training flows used to score candidate actions
+knob1_grid_points: 9     # a1 in linspace(-1, 1, 9), a2..a4 = 0
+compass_step: 0.25       # first step for knobs 2-4, halved when no candidate improves
+compass_rounds: 3

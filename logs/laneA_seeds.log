@@ -1,0 +1,66 @@
+[phase3_T50_first/ppo_s1] ppo: 60 iterations x 200 sim steps = 12000 (budget 12000), 8 evals  agent={'num_envs': 8, 'num_steps': 25, 'update_epochs': 10, 'num_minibatches': 4, 'lr': 0.0003, 'anneal_lr': True, 'gamma': 0.95, 'gae_lambda': 0.95, 'clip_eps': 0.2, 'vf_coef': 0.5, 'ent_coef': 0.0, 'max_grad_norm': 0.5, 'hidden': (64, 64), 'critic_hidden': (64, 64), 'init_log_std': -0.5, 'reward_scale': 1.0}
+  step        0  eval tke 1.034 effort 0.008 return -51.725
+  step     1600  train ret    -58.20  eval tke 0.986 effort 0.193 return -50.278  action_mag 0.457 policy_std 0.603  [176s train]
+  step     3000  train ret    -55.39  eval tke 0.955 effort 0.392 return -49.730  action_mag 0.464 policy_std 0.591  [334s train]
+  step     4400  train ret    -54.33  eval tke 0.928 effort 0.463 return -48.726  action_mag 0.469 policy_std 0.582  [490s train]
+  step     6000  train ret    -53.18  eval tke 0.902 effort 0.510 return -47.631  action_mag 0.477 policy_std 0.578  [673s train]
+  step     7600  train ret    -52.65  eval tke 0.885 effort 0.490 return -46.678  action_mag 0.487 policy_std 0.567  [852s train]
+  step     9000  train ret    -51.58  eval tke 0.868 effort 0.509 return -45.957  action_mag 0.498 policy_std 0.564  [1008s train]
+  step    10400  train ret    -50.37  eval tke 0.849 effort 0.591 return -45.387  action_mag 0.502 policy_std 0.56  [1163s train]
+  step    12000  train ret    -49.99  eval tke 0.847 effort 0.575 return -45.218  action_mag 0.502 policy_std 0.558  [1338s train]
+  done: 12000 sim steps, 1338s training -> /Users/mokshamac/kolmo-control/checkpoints/phase3_T50_first/ppo_s1.pkl
+[phase3_T50_first/td3_s1] td3: 1500 iterations x 8 sim steps = 12000 (budget 12000), 8 evals  agent={'num_envs': 8, 'num_steps': 1, 'utd': 1, 'buffer_size': 100000, 'batch_size': 256, 'learning_starts': 1000, 'lr_policy': 0.0003, 'lr_critic': 0.0003, 'gamma': 0.95, 'tau': 0.005, 'expl_noise': 0.1, 'policy_noise': 0.2, 'noise_clip': 0.5, 'policy_delay': 2, 'hidden': (64, 64), 'critic_hidden': (256, 256), 'reward_scale': 1.0}
+  step        0  eval tke 1.040 effort 0.006 return -52.050
+  step     1504  train ret    -58.46  eval tke 0.916 effort 0.451 return -48.051  action_mag 0.461 q_mean -2.11  [165s train]
+  step     3000  train ret    -48.66  eval tke 0.921 effort 0.461 return -48.342  action_mag 0.246 q_mean -4.1  [337s train]
+  step     4496  train ret    -47.94  eval tke 0.889 effort 0.527 return -47.099  action_mag 0.249 q_mean -6.68  [508s train]
+  step     6000  train ret    -47.28  eval tke 0.897 effort 0.534 return -47.512  action_mag 0.262 q_mean -8.86  [681s train]
+  step     7504  train ret    -47.76  eval tke 0.905 effort 0.536 return -47.936  action_mag 0.274 q_mean -10.7  [853s train]
+  step     9000  train ret    -47.31  eval tke 0.878 effort 0.567 return -46.715  action_mag 0.271 q_mean -12.1  [1025s train]
+  step    10496  train ret    -47.61  eval tke 0.893 effort 0.546 return -47.385  action_mag 0.27 q_mean -13.4  [1196s train]
+  step    12000  train ret    -47.02  eval tke 0.883 effort 0.581 return -47.067  action_mag 0.275 q_mean -14.4  [1369s train]
+  done: 12000 sim steps, 1369s training -> /Users/mokshamac/kolmo-control/checkpoints/phase3_T50_first/td3_s1.pkl
+[phase3_T50_first/bptt_h10_s1] bptt: 150 iterations x 80 sim steps = 12000 (budget 12000), 8 evals  agent={'num_envs': 8, 'horizon': 10, 'lr': 0.001, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval tke 1.039 effort 0.010 return -51.974
+  step     1520  train ret    -48.74  eval tke 0.926 effort 0.200 return -47.300  grad_norm 0.388 grad_cos 0.936 action_mag 0.0506  [904s train]
+  step     3040  train ret    -47.19  eval tke 0.874 effort 0.350 return -45.427  grad_norm 0.417 grad_cos 0.925 action_mag 0.145  [1804s train]
+  step     4480  train ret    -45.01  eval tke 0.864 effort 0.376 return -45.073  grad_norm 0.503 grad_cos 0.986 action_mag 0.187  [2656s train]
+  step     6000  train ret    -45.24  eval tke 0.872 effort 0.357 return -45.365  grad_norm 0.511 grad_cos 0.988 action_mag 0.181  [3563s train]
+  step     7520  train ret    -45.13  eval tke 0.866 effort 0.368 return -45.140  grad_norm 0.476 grad_cos 0.979 action_mag 0.18  [4473s train]
+  step     8960  train ret    -44.44  eval tke 0.853 effort 0.393 return -44.637  grad_norm 0.436 grad_cos 0.896 action_mag 0.187  [5340s train]
+  step    10480  train ret    -45.52  eval tke 0.864 effort 0.380 return -45.092  grad_norm 0.452 grad_cos 0.987 action_mag 0.199  [6262s train]
+  step    12000  train ret    -44.94  eval tke 0.867 effort 0.366 return -45.177  grad_norm 0.503 grad_cos 0.985 action_mag 0.186  [7185s train]
+  done: 12000 sim steps, 7185s training -> /Users/mokshamac/kolmo-control/checkpoints/phase3_T50_first/bptt_h10_s1.pkl
+[phase3_T50_first/ppo_s2] ppo: 60 iterations x 200 sim steps = 12000 (budget 12000), 8 evals  agent={'num_envs': 8, 'num_steps': 25, 'update_epochs': 10, 'num_minibatches': 4, 'lr': 0.0003, 'anneal_lr': True, 'gamma': 0.95, 'gae_lambda': 0.95, 'clip_eps': 0.2, 'vf_coef': 0.5, 'ent_coef': 0.0, 'max_grad_norm': 0.5, 'hidden': (64, 64), 'critic_hidden': (64, 64), 'init_log_std': -0.5, 'reward_scale': 1.0}
+  step        0  eval tke 1.047 effort 0.009 return -52.391
+  step     1600  train ret    -58.44  eval tke 1.025 effort 0.136 return -51.920  action_mag 0.459 policy_std 0.606  [180s train]
+  step     3000  train ret    -56.65  eval tke 0.968 effort 0.226 return -49.505  action_mag 0.458 policy_std 0.595  [336s train]
+  step     4400  train ret    -55.57  eval tke 0.931 effort 0.380 return -48.466  action_mag 0.459 policy_std 0.583  [493s train]
+  step     6000  train ret    -53.24  eval tke 0.934 effort 0.341 return -48.414  action_mag 0.465 policy_std 0.568  [671s train]
+  step     7600  train ret    -51.64  eval tke 0.888 effort 0.430 return -46.542  action_mag 0.47 policy_std 0.56  [849s train]
+  step     9000  train ret    -52.01  eval tke 0.850 effort 0.560 return -45.275  action_mag 0.481 policy_std 0.553  [1006s train]
+  step    10400  train ret    -50.55  eval tke 0.847 effort 0.603 return -45.360  action_mag 0.519 policy_std 0.55  [1162s train]
+  step    12000  train ret    -49.89  eval tke 0.842 effort 0.618 return -45.185  action_mag 0.51 policy_std 0.549  [1339s train]
+  done: 12000 sim steps, 1339s training -> /Users/mokshamac/kolmo-control/checkpoints/phase3_T50_first/ppo_s2.pkl
+[phase3_T50_first/td3_s2] td3: 1500 iterations x 8 sim steps = 12000 (budget 12000), 8 evals  agent={'num_envs': 8, 'num_steps': 1, 'utd': 1, 'buffer_size': 100000, 'batch_size': 256, 'learning_starts': 1000, 'lr_policy': 0.0003, 'lr_critic': 0.0003, 'gamma': 0.95, 'tau': 0.005, 'expl_noise': 0.1, 'policy_noise': 0.2, 'noise_clip': 0.5, 'policy_delay': 2, 'hidden': (64, 64), 'critic_hidden': (256, 256), 'reward_scale': 1.0}
+  step        0  eval tke 1.041 effort 0.008 return -52.103
+  step     1504  train ret    -58.44  eval tke 0.937 effort 0.621 return -49.956  action_mag 0.466 q_mean -2.08  [168s train]
+  step     3000  train ret    -48.67  eval tke 0.946 effort 0.488 return -49.723  action_mag 0.268 q_mean -4.06  [342s train]
+  step     4496  train ret    -48.70  eval tke 0.911 effort 0.555 return -48.334  action_mag 0.265 q_mean -6.67  [516s train]
+  step     6000  train ret    -48.11  eval tke 0.912 effort 0.525 return -48.246  action_mag 0.268 q_mean -8.87  [690s train]
+  step     7504  train ret    -47.80  eval tke 0.918 effort 0.506 return -48.406  action_mag 0.269 q_mean -10.7  [865s train]
+  step     9000  train ret    -47.46  eval tke 0.900 effort 0.525 return -47.632  action_mag 0.276 q_mean -12.2  [1041s train]
+  step    10496  train ret    -48.09  eval tke 0.891 effort 0.567 return -47.403  action_mag 0.304 q_mean -13.4  [1216s train]
+  step    12000  train ret    -47.56  eval tke 0.910 effort 0.560 return -48.315  action_mag 0.291 q_mean -14.5  [1391s train]
+  done: 12000 sim steps, 1391s training -> /Users/mokshamac/kolmo-control/checkpoints/phase3_T50_first/td3_s2.pkl
+[phase3_T50_first/bptt_h10_s2] bptt: 150 iterations x 80 sim steps = 12000 (budget 12000), 8 evals  agent={'num_envs': 8, 'horizon': 10, 'lr': 0.001, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval tke 1.051 effort 0.012 return -52.591
+  step     1520  train ret    -49.02  eval tke 0.921 effort 0.224 return -47.147  grad_norm 0.383 grad_cos 0.928 action_mag 0.0596  [922s train]
+  step     3040  train ret    -46.42  eval tke 0.885 effort 0.329 return -45.895  grad_norm 0.429 grad_cos 0.921 action_mag 0.144  [1844s train]
+  step     4480  train ret    -45.16  eval tke 0.871 effort 0.355 return -45.330  grad_norm 0.522 grad_cos 0.986 action_mag 0.172  [2717s train]
+  step     6000  train ret    -45.15  eval tke 0.872 effort 0.365 return -45.406  grad_norm 0.496 grad_cos 0.974 action_mag 0.181  [3639s train]
+  step     7520  train ret    -44.71  eval tke 0.871 effort 0.359 return -45.328  grad_norm 0.477 grad_cos 0.979 action_mag 0.186  [4561s train]
+  step     8960  train ret    -45.32  eval tke 0.879 effort 0.339 return -45.655  grad_norm 0.506 grad_cos 0.982 action_mag 0.172  [5436s train]
+  step    10480  train ret    -45.18  eval tke 0.866 effort 0.353 return -45.072  grad_norm 0.416 grad_cos 0.905 action_mag 0.172  [6358s train]
+  step    12000  train ret    -45.18  eval tke 0.870 effort 0.365 return -45.315  grad_norm 0.492 grad_cos 0.984 action_mag 0.184  [7273s train]
+  done: 12000 sim steps, 7273s training -> /Users/mokshamac/kolmo-control/checkpoints/phase3_T50_first/bptt_h10_s2.pkl

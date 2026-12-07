@@ -1,0 +1,130 @@
+[phase15_pendulum/ppo_s1] ppo: 312 iterations x 3200 sim steps = 998400 (budget 1000000), 10 evals  agent={'num_envs': 16, 'num_steps': 200, 'update_epochs': 10, 'num_minibatches': 4, 'lr': 0.001, 'anneal_lr': True, 'gamma': 0.99, 'gae_lambda': 0.95, 'clip_eps': 0.2, 'vf_coef': 0.5, 'ent_coef': 0.0, 'max_grad_norm': 0.5, 'hidden': (64, 64), 'critic_hidden': (64, 64), 'init_log_std': 0.0, 'reward_scale': 0.1}
+  step        0  eval return -1254.501
+  step    99200  train ret   -882.78  eval return -191.245  action_mag 0.638 policy_std 0.929  [4s train]
+  step   198400  train ret   -202.15  eval return -160.915  action_mag 0.549 policy_std 0.492  [7s train]
+  step   300800  train ret   -164.69  eval return -158.017  action_mag 0.403 policy_std 0.295  [11s train]
+  step   400000  train ret   -167.03  eval return -159.858  action_mag 0.364 policy_std 0.241  [13s train]
+  step   499200  train ret   -156.37  eval return -165.200  action_mag 0.329 policy_std 0.204  [15s train]
+  step   598400  train ret   -157.10  eval return -157.074  action_mag 0.305 policy_std 0.183  [18s train]
+  step   697600  train ret   -159.65  eval return -160.112  action_mag 0.298 policy_std 0.166  [20s train]
+  step   800000  train ret   -152.61  eval return -159.652  action_mag 0.277 policy_std 0.154  [22s train]
+  step   899200  train ret   -154.76  eval return -159.265  action_mag 0.269 policy_std 0.145  [25s train]
+  step   998400  train ret   -150.96  eval return -158.820  action_mag 0.259 policy_std 0.142  [27s train]
+  done: 998400 sim steps, 27s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/ppo_s1.pkl
+[phase15_pendulum/ppo_s2] ppo: 312 iterations x 3200 sim steps = 998400 (budget 1000000), 10 evals  agent={'num_envs': 16, 'num_steps': 200, 'update_epochs': 10, 'num_minibatches': 4, 'lr': 0.001, 'anneal_lr': True, 'gamma': 0.99, 'gae_lambda': 0.95, 'clip_eps': 0.2, 'vf_coef': 0.5, 'ent_coef': 0.0, 'max_grad_norm': 0.5, 'hidden': (64, 64), 'critic_hidden': (64, 64), 'init_log_std': 0.0, 'reward_scale': 0.1}
+  step        0  eval return -1240.592
+  step    99200  train ret   -914.52  eval return -241.616  action_mag 0.648 policy_std 0.881  [4s train]
+  step   198400  train ret   -225.47  eval return -167.472  action_mag 0.547 policy_std 0.499  [7s train]
+  step   300800  train ret   -168.52  eval return -170.568  action_mag 0.407 policy_std 0.295  [11s train]
+  step   400000  train ret   -158.04  eval return -164.991  action_mag 0.338 policy_std 0.229  [13s train]
+  step   499200  train ret   -159.18  eval return -166.422  action_mag 0.305 policy_std 0.181  [15s train]
+  step   598400  train ret   -154.94  eval return -162.966  action_mag 0.282 policy_std 0.165  [18s train]
+  step   697600  train ret   -156.74  eval return -163.153  action_mag 0.267 policy_std 0.148  [21s train]
+  step   800000  train ret   -158.54  eval return -160.748  action_mag 0.263 policy_std 0.142  [23s train]
+  step   899200  train ret   -160.65  eval return -160.634  action_mag 0.26 policy_std 0.135  [26s train]
+  step   998400  train ret   -150.90  eval return -159.674  action_mag 0.255 policy_std 0.131  [29s train]
+  done: 998400 sim steps, 29s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/ppo_s2.pkl
+[phase15_pendulum/td3_s1] td3: 6250 iterations x 8 sim steps = 50000 (budget 50000), 10 evals  agent={'num_envs': 8, 'num_steps': 1, 'utd': 1, 'buffer_size': 100000, 'batch_size': 256, 'learning_starts': 2000, 'lr_policy': 0.0003, 'lr_critic': 0.0003, 'gamma': 0.99, 'tau': 0.005, 'expl_noise': 0.1, 'policy_noise': 0.2, 'noise_clip': 0.5, 'policy_delay': 2, 'hidden': (64, 64), 'critic_hidden': (256, 256), 'reward_scale': 1.0}
+  step        0  eval return -1224.836
+  step     5000  train ret  -1380.37  eval return -1118.306  action_mag 0.545 q_mean -24.7  [15s train]
+  step    10000  train ret   -436.98  eval return -163.292  action_mag 0.463 q_mean -65.4  [40s train]
+  step    15000  train ret   -231.75  eval return -439.072  action_mag 0.552 q_mean -69  [64s train]
+  step    20000  train ret   -282.81  eval return -162.494  action_mag 0.4 q_mean -70.4  [87s train]
+  step    25000  train ret   -170.74  eval return -161.731  action_mag 0.625 q_mean -64.2  [112s train]
+  step    30000  train ret   -145.39  eval return -161.861  action_mag 0.521 q_mean -53.3  [136s train]
+  step    35000  train ret   -178.78  eval return -161.540  action_mag 0.591 q_mean -46.4  [159s train]
+  step    40000  train ret   -138.56  eval return -162.418  action_mag 0.626 q_mean -42.5  [182s train]
+  step    45000  train ret   -165.89  eval return -162.583  action_mag 0.498 q_mean -40.2  [206s train]
+  step    50000  train ret   -151.04  eval return -162.484  action_mag 0.401 q_mean -38.3  [232s train]
+  done: 50000 sim steps, 232s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/td3_s1.pkl
+[phase15_pendulum/td3_s2] td3: 6250 iterations x 8 sim steps = 50000 (budget 50000), 10 evals  agent={'num_envs': 8, 'num_steps': 1, 'utd': 1, 'buffer_size': 100000, 'batch_size': 256, 'learning_starts': 2000, 'lr_policy': 0.0003, 'lr_critic': 0.0003, 'gamma': 0.99, 'tau': 0.005, 'expl_noise': 0.1, 'policy_noise': 0.2, 'noise_clip': 0.5, 'policy_delay': 2, 'hidden': (64, 64), 'critic_hidden': (256, 256), 'reward_scale': 1.0}
+  step        0  eval return -1231.449
+  step     5000  train ret  -1366.01  eval return -1025.709  action_mag 0.565 q_mean -24.2  [17s train]
+  step    10000  train ret   -378.93  eval return -164.323  action_mag 0.499 q_mean -63.7  [41s train]
+  step    15000  train ret   -184.45  eval return -161.733  action_mag 0.533 q_mean -66.3  [64s train]
+  step    20000  train ret   -146.21  eval return -160.531  action_mag 0.264 q_mean -61.8  [87s train]
+  step    25000  train ret   -145.71  eval return -161.595  action_mag 0.41 q_mean -54.6  [109s train]
+  step    30000  train ret   -158.54  eval return -162.084  action_mag 0.808 q_mean -48.1  [132s train]
+  step    35000  train ret   -131.18  eval return -160.309  action_mag 0.877 q_mean -42.7  [154s train]
+  step    40000  train ret   -171.46  eval return -156.549  action_mag 0.891 q_mean -39.2  [176s train]
+  step    45000  train ret   -146.35  eval return -156.370  action_mag 0.877 q_mean -36.4  [200s train]
+  step    50000  train ret   -154.53  eval return -155.874  action_mag 0.869 q_mean -34.5  [219s train]
+  done: 50000 sim steps, 219s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/td3_s2.pkl
+[phase15_pendulum/bptt_h20_s1] bptt: 3125 iterations x 320 sim steps = 1000000 (budget 1000000), 10 evals  agent={'num_envs': 16, 'horizon': 20, 'lr': 0.003, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval return -1224.836
+  step    99840  train ret  -1140.21  eval return -1098.865  grad_norm 1.11 grad_cos 0.84 action_mag 0.951  [1s train]
+  step   200000  train ret   -673.24  eval return -188.922  grad_norm 0.304 grad_cos 0.699 action_mag 0.862  [2s train]
+  step   300160  train ret   -164.63  eval return -175.420  grad_norm 0.0159 grad_cos 1 action_mag 0.0267  [3s train]
+  step   400000  train ret   -161.78  eval return -173.558  grad_norm 0.0209 grad_cos 1 action_mag 0.0281  [4s train]
+  step   499840  train ret   -168.35  eval return -181.454  grad_norm 0.0355 grad_cos 1 action_mag 0.0468  [4s train]
+  step   600000  train ret   -172.10  eval return -171.224  grad_norm 0.0197 grad_cos 1 action_mag 0.0311  [5s train]
+  step   700160  train ret   -157.32  eval return -171.329  grad_norm 0.0218 grad_cos 1 action_mag 0.0293  [5s train]
+  step   800000  train ret   -158.75  eval return -170.691  grad_norm 0.0169 grad_cos 1 action_mag 0.0266  [6s train]
+  step   899840  train ret   -162.39  eval return -173.027  grad_norm 0.019 grad_cos 1 action_mag 0.0325  [6s train]
+  step  1000000  train ret   -171.79  eval return -162.600  grad_norm 0.019 grad_cos 1 action_mag 0.0291  [6s train]
+  done: 1000000 sim steps, 6s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/bptt_h20_s1.pkl
+[phase15_pendulum/bptt_h20_s2] bptt: 3125 iterations x 320 sim steps = 1000000 (budget 1000000), 10 evals  agent={'num_envs': 16, 'horizon': 20, 'lr': 0.003, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval return -1231.449
+  step    99840  train ret  -1131.63  eval return -959.880  grad_norm 1.05 grad_cos 0.822 action_mag 0.948  [1s train]
+  step   200000  train ret   -376.99  eval return -184.488  grad_norm 0.104 grad_cos 0.821 action_mag 0.303  [2s train]
+  step   300160  train ret   -151.33  eval return -178.387  grad_norm 0.0232 grad_cos 1 action_mag 0.0308  [3s train]
+  step   400000  train ret   -163.70  eval return -161.774  grad_norm 0.0206 grad_cos 1 action_mag 0.0237  [4s train]
+  step   499840  train ret   -162.56  eval return -173.763  grad_norm 0.0196 grad_cos 1 action_mag 0.0267  [4s train]
+  step   600000  train ret   -164.12  eval return -162.968  grad_norm 0.0245 grad_cos 1 action_mag 0.0301  [5s train]
+  step   700160  train ret   -154.26  eval return -160.367  grad_norm 0.0158 grad_cos 1 action_mag 0.0244  [5s train]
+  step   800000  train ret   -154.40  eval return -164.523  grad_norm 0.0189 grad_cos 1 action_mag 0.0288  [6s train]
+  step   899840  train ret   -161.25  eval return -161.528  grad_norm 0.021 grad_cos 1 action_mag 0.0317  [6s train]
+  step  1000000  train ret   -154.39  eval return -190.808  grad_norm 0.0103 grad_cos 1 action_mag 0.0226  [7s train]
+  done: 1000000 sim steps, 7s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/bptt_h20_s2.pkl
+[phase15_pendulum/bptt_h50_s1] bptt: 1250 iterations x 800 sim steps = 1000000 (budget 1000000), 10 evals  agent={'num_envs': 16, 'horizon': 50, 'lr': 0.003, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval return -1224.836
+  step   100000  train ret  -1175.71  eval return -1135.032  grad_norm 9.88 grad_cos 0.975 action_mag 0.194  [1s train]
+  step   200000  train ret   -926.33  eval return -1083.026  grad_norm 8.46 grad_cos 0.929 action_mag 0.731  [2s train]
+  step   300000  train ret   -820.79  eval return -741.104  grad_norm 9.04 grad_cos 0.976 action_mag 0.779  [3s train]
+  step   400000  train ret   -515.19  eval return -236.504  grad_norm 6.89 grad_cos 0.975 action_mag 0.664  [3s train]
+  step   500000  train ret   -263.09  eval return -213.398  grad_norm 0.547 grad_cos 0.993 action_mag 0.244  [3s train]
+  step   600000  train ret   -173.22  eval return -165.366  grad_norm 0.226 grad_cos 0.999 action_mag 0.139  [4s train]
+  step   700000  train ret   -154.70  eval return -171.121  grad_norm 0.0917 grad_cos 1 action_mag 0.0439  [4s train]
+  step   800000  train ret   -147.11  eval return -163.266  grad_norm 0.0686 grad_cos 1 action_mag 0.0384  [5s train]
+  step   900000  train ret   -150.90  eval return -162.927  grad_norm 0.0967 grad_cos 1 action_mag 0.0581  [5s train]
+  step  1000000  train ret   -149.34  eval return -162.165  grad_norm 0.0929 grad_cos 1 action_mag 0.0629  [5s train]
+  done: 1000000 sim steps, 5s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/bptt_h50_s1.pkl
+[phase15_pendulum/bptt_h50_s2] bptt: 1250 iterations x 800 sim steps = 1000000 (budget 1000000), 10 evals  agent={'num_envs': 16, 'horizon': 50, 'lr': 0.003, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval return -1231.449
+  step   100000  train ret  -1199.98  eval return -1146.159  grad_norm 11.4 grad_cos 0.987 action_mag 0.219  [1s train]
+  step   200000  train ret   -973.96  eval return -766.812  grad_norm 9.57 grad_cos 0.964 action_mag 0.598  [2s train]
+  step   300000  train ret   -519.45  eval return -270.645  grad_norm 6.59 grad_cos 0.963 action_mag 0.577  [3s train]
+  step   400000  train ret   -198.10  eval return -166.920  grad_norm 0.189 grad_cos 0.993 action_mag 0.127  [3s train]
+  step   500000  train ret   -165.69  eval return -165.560  grad_norm 0.0795 grad_cos 1 action_mag 0.0517  [3s train]
+  step   600000  train ret   -158.98  eval return -161.256  grad_norm 0.0549 grad_cos 1 action_mag 0.0472  [4s train]
+  step   700000  train ret   -151.81  eval return -160.529  grad_norm 0.0462 grad_cos 1 action_mag 0.0389  [4s train]
+  step   800000  train ret   -153.95  eval return -159.834  grad_norm 0.0309 grad_cos 1 action_mag 0.0308  [5s train]
+  step   900000  train ret   -143.31  eval return -154.870  grad_norm 0.0195 grad_cos 1 action_mag 0.0215  [5s train]
+  step  1000000  train ret   -146.81  eval return -159.719  grad_norm 0.038 grad_cos 1 action_mag 0.0377  [5s train]
+  done: 1000000 sim steps, 5s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/bptt_h50_s2.pkl
+[phase15_pendulum/bptt_h200_s1] bptt: 312 iterations x 3200 sim steps = 998400 (budget 1000000), 10 evals  agent={'num_envs': 16, 'horizon': 200, 'lr': 0.003, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval return -1224.836
+  step    99200  train ret  -1182.78  eval return -1233.190  grad_norm 33.2 grad_cos 0.772 action_mag 0.12  [1s train]
+  step   198400  train ret  -1148.62  eval return -1065.934  grad_norm 39 grad_cos 0.977 action_mag 0.181  [2s train]
+  step   300800  train ret  -1066.99  eval return -1189.913  grad_norm 221 grad_cos 0.333 action_mag 0.231  [3s train]
+  step   400000  train ret  -1130.31  eval return -1089.416  grad_norm 68 grad_cos 0.919 action_mag 0.293  [4s train]
+  step   499200  train ret  -1102.44  eval return -1115.339  grad_norm 788 grad_cos 0.753 action_mag 0.187  [4s train]
+  step   598400  train ret  -1156.57  eval return -1083.359  grad_norm 37 grad_cos 0.949 action_mag 0.263  [5s train]
+  step   697600  train ret  -1128.80  eval return -925.646  grad_norm 49.9 grad_cos 0.911 action_mag 0.346  [5s train]
+  step   800000  train ret  -1066.18  eval return -1044.879  grad_norm 52 grad_cos 0.865 action_mag 0.432  [5s train]
+  step   899200  train ret  -1106.38  eval return -1046.234  grad_norm 45.3 grad_cos 0.321 action_mag 0.429  [6s train]
+  step   998400  train ret  -1083.38  eval return -1062.643  grad_norm 38.4 grad_cos 0.808 action_mag 0.572  [6s train]
+  done: 998400 sim steps, 6s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/bptt_h200_s1.pkl
+[phase15_pendulum/bptt_h200_s2] bptt: 312 iterations x 3200 sim steps = 998400 (budget 1000000), 10 evals  agent={'num_envs': 16, 'horizon': 200, 'lr': 0.003, 'grad_clip': 1.0, 'grad_consistency': True, 'hidden': (64, 64), 'reward_scale': 1.0}
+  step        0  eval return -1231.449
+  step    99200  train ret  -1186.16  eval return -1175.911  grad_norm 45.5 grad_cos 0.866 action_mag 0.083  [1s train]
+  step   198400  train ret  -1154.34  eval return -1098.617  grad_norm 36.8 grad_cos 0.904 action_mag 0.16  [2s train]
+  step   300800  train ret  -1145.84  eval return -1194.483  grad_norm 23.6 grad_cos 0.898 action_mag 0.217  [3s train]
+  step   400000  train ret  -1117.46  eval return -1045.771  grad_norm 23.1 grad_cos 0.665 action_mag 0.316  [4s train]
+  step   499200  train ret  -1032.18  eval return -1138.449  grad_norm 124 grad_cos 0.75 action_mag 0.388  [4s train]
+  step   598400  train ret  -1036.45  eval return -1013.527  grad_norm 364 grad_cos 0.193 action_mag 0.39  [5s train]
+  step   697600  train ret  -1073.38  eval return -1067.816  grad_norm 62.3 grad_cos 0.425 action_mag 0.457  [5s train]
+  step   800000  train ret  -1061.72  eval return -1104.918  grad_norm 44.5 grad_cos 0.162 action_mag 0.49  [6s train]
+  step   899200  train ret  -1049.27  eval return -1142.770  grad_norm 109 grad_cos 0.82 action_mag 0.584  [6s train]
+  step   998400  train ret   -975.71  eval return -990.953  grad_norm 1.33e+03 grad_cos -0.63 action_mag 0.578  [6s train]
+  done: 998400 sim steps, 6s training -> /Users/mokshamac/kolmo-control/checkpoints/phase15_pendulum/bptt_h200_s2.pkl

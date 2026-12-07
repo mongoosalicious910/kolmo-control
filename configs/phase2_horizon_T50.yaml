@@ -1,0 +1,16 @@
+# Phase 2 (reduced CPU version): how BPTT depends on its horizon H at T = 50 (Q2, Q3).
+# H = 10 for seed 0 is already in results/phase3_T50_first/. H must divide T = 50.
+# grad_cos (agreement of the gradient from two halves of the envs) and grad_norm show where
+# chaos makes the gradient large and meaningless (Q2); effort / action size shows whether short
+# horizons learn too-timid control (Q3).
+# Note: at a fixed budget, longer H means fewer gradient updates (budget / (8 envs x H)):
+# H = 5 -> 300 updates, H = 25 -> 60, H = 50 -> 30. That trade-off is part of what BPTT costs.
+experiment: phase2_horizon_T50
+env: {name: kolmo, preset: local, episode_steps: 50, penalty_type: l1, penalty: 0.1}
+budget: 12000
+evals: 8
+seeds: [0]
+runs:
+  bptt_h25: {method: bptt, agent: {horizon: 25, grad_consistency: true}}
+  bptt_h50: {method: bptt, agent: {horizon: 50, grad_consistency: true}}
+  bptt_h5:  {method: bptt, agent: {horizon: 5,  grad_consistency: true}}

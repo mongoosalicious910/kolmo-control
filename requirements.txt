@@ -1,0 +1,20 @@
+# Pinned to the versions validated in the first project (~/kolmogorov_rl/.venv).
+jax==0.10.2
+jaxlib==0.10.2
+hydrogym==1.0.0
+# HydroGym imports these without declaring them:
+Navix==0.7.4
+omegaconf==2.3.1
+toml==0.10.2
+tree-math==0.2.1
+gymnax==0.0.9
+optax==0.2.8
+flax==0.12.8
+distrax==0.1.9
+chex==0.1.92
+numpy==2.4.6
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.11.2
+PyYAML==6.0.3
+pytest==9.1.1

@@ -1,0 +1,12 @@
+# Phase 5: the three methods at a longer episode (T = 100, Q5), one seed. Double budget (24k),
+# as planned for long episodes. Compare against results/phase1/baselines.csv (episode_steps = 100):
+# with more time per episode, feedback has more room to beat the best constant (Q4).
+experiment: phase5_T100
+env: {name: kolmo, preset: local, episode_steps: 100, penalty_type: l1, penalty: 0.1}
+budget: 24000
+evals: 8
+seeds: [0]
+runs:
+  td3:      {method: td3,  agent: {}}
+  ppo:      {method: ppo,  agent: {init_log_std: -0.5}}
+  bptt_h10: {method: bptt, agent: {horizon: 10, grad_consistency: true}}

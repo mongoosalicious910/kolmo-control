@@ -1,0 +1,15 @@
+# First full runs on the flow (one seed each): the first Q1 learning curves and a first
+# look at Q4 (does anything beat the best constant for T = 50?). BPTT uses the provisional
+# horizon H = 10 until the Phase 2 sweep. td3_big checks that the shared 64x64 policy
+# doesn't handicap TD3 (its usual policy size is 256x256).
+# Compare against results/phase1/baselines.csv (episode_steps = 50).
+experiment: phase3_T50_first
+env: {name: kolmo, preset: local, episode_steps: 50, penalty_type: l1, penalty: 0.1}
+budget: 12000
+evals: 8
+seeds: [0]
+runs:
+  ppo:      {method: ppo,  agent: {init_log_std: -0.5}}
+  td3:      {method: td3,  agent: {}}
+  td3_big:  {method: td3,  agent: {hidden: [256, 256]}}
+  bptt_h10: {method: bptt, agent: {horizon: 10, grad_consistency: true}}

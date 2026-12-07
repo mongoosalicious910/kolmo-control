@@ -1,0 +1,43 @@
+=== physics: zero ===
+  zero          flow 0: lambda=0.356/time unit  Lyapunov time=2.81  predictability=53.9  decorrelation=3.50
+  zero          flow 1: lambda=0.454/time unit  Lyapunov time=2.20  predictability=53.1  decorrelation=3.30
+  zero          flow 2: lambda=0.495/time unit  Lyapunov time=2.02  predictability=54.5  decorrelation=3.20
+  zero          flow 3: lambda=0.464/time unit  Lyapunov time=2.15  predictability=47.1  decorrelation=3.10
+  zero          flow 4: lambda=0.395/time unit  Lyapunov time=2.53  predictability=56.0  decorrelation=3.10
+  zero          flow 5: lambda=0.480/time unit  Lyapunov time=2.08  predictability=50.5  decorrelation=3.50
+  zero          flow 6: lambda=0.382/time unit  Lyapunov time=2.62  predictability=54.7  decorrelation=3.90
+  zero          flow 7: lambda=0.357/time unit  Lyapunov time=2.80  predictability=67.4  decorrelation=4.20
+zero: Lyapunov time 2.40 ± 0.32, predictability 54.7, decorrelation 3.48 (time units; 1 local step = 1)  [316s]
+=== baselines ===
+T=  25  zero: TKE 1.057   best constant [-1.  0.  0.  0.]: TKE 0.911 effort 0.500 return -24.01   [574s, 6200 sim steps]
+T=  50  zero: TKE 1.063   best constant [-1.  0.  0.  0.]: TKE 0.826 effort 0.500 return -43.78   [1385s, 12400 sim steps]
+T= 100  zero: TKE 1.049   best constant [-1.  0.  0.  0.]: TKE 0.711 effort 0.500 return -76.09   [2048s, 24800 sim steps]
+T= 200  zero: TKE 1.036   best constant [-1.     0.     0.     0.062]: TKE 0.593 effort 0.531 return -129.24   [4068s, 49600 sim steps]
+=== physics: best constant ===
+  best_constant flow 0: lambda=0.198/time unit  Lyapunov time=5.05  predictability=nan  decorrelation=12.70
+  best_constant flow 1: lambda=0.290/time unit  Lyapunov time=3.45  predictability=nan  decorrelation=7.40
+  best_constant flow 2: lambda=0.272/time unit  Lyapunov time=3.68  predictability=nan  decorrelation=5.20
+  best_constant flow 3: lambda=0.220/time unit  Lyapunov time=4.55  predictability=nan  decorrelation=12.10
+  best_constant flow 4: lambda=0.187/time unit  Lyapunov time=5.34  predictability=nan  decorrelation=10.10
+  best_constant flow 5: lambda=0.152/time unit  Lyapunov time=6.59  predictability=nan  decorrelation=3.30
+  best_constant flow 6: lambda=0.144/time unit  Lyapunov time=6.96  predictability=nan  decorrelation=9.50
+  best_constant flow 7: lambda=0.223/time unit  Lyapunov time=4.48  predictability=nan  decorrelation=6.70
+best_constant: Lyapunov time 5.01 ± 1.26, predictability nan, decorrelation 8.38 (time units; 1 local step = 1)  [316s]
+=== figures ===
+              lyapunov_time        ... decorrelation_time     
+                       mean   std  ...               mean  std
+condition                          ...                        
+best_constant          5.01  1.26  ...               8.38  3.3
+zero                   2.40  0.32  ...               3.48  0.4
+
+[2 rows x 6 columns]
+       method  episode_steps   tke  tke_std  effort   return   a1  a2  a3    a4  sim_steps  wall_clock_s
+         zero             25 1.057    0.047   0.000  -26.433  0.0 0.0 0.0 0.000          0         0.000
+best_constant             25 0.911    0.039   0.500  -24.014 -1.0 0.0 0.0 0.000       6200       573.669
+         zero             50 1.063    0.026   0.000  -53.141  0.0 0.0 0.0 0.000          0         0.000
+best_constant             50 0.826    0.029   0.500  -43.784 -1.0 0.0 0.0 0.000      12400      1384.972
+         zero            100 1.049    0.009   0.000 -104.927  0.0 0.0 0.0 0.000          0         0.000
+best_constant            100 0.711    0.021   0.500  -76.091 -1.0 0.0 0.0 0.000      24800      2048.202
+         zero            200 1.036    0.005   0.000 -207.162  0.0 0.0 0.0 0.000          0         0.000
+best_constant            200 0.593    0.013   0.531 -129.242 -1.0 0.0 0.0 0.062      49600      4068.133
+=== done Wed Dec  2 18:17:59 EST 2026 ===

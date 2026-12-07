@@ -1,0 +1,49 @@
+start Thu Dec  3 01:39:22 EST 2026
+training done Thu Dec  3 08:19:24 EST 2026
+     run  seed   tke  tke_std  effort  return  action_time_std  wall_clock_s
+     ppo     0 0.855    0.032   0.564 -45.594            0.053       934.651
+     td3     0 0.829    0.029   0.743 -45.167            0.110       974.122
+ td3_big     0 0.834    0.033   0.773 -45.560            0.151       988.419
+bptt_h10     0 0.874    0.025   0.344 -45.411            0.004      4984.847
+     ppo     1 0.847    0.033   0.575 -45.218            0.067      1338.250
+     td3     1 0.883    0.034   0.581 -47.067            0.161      1368.999
+bptt_h10     1 0.867    0.032   0.366 -45.177            0.003      7184.793
+     ppo     2 0.842    0.033   0.618 -45.185            0.037      1338.546
+     td3     2 0.910    0.042   0.560 -48.315            0.200      1390.632
+bptt_h10     2 0.870    0.035   0.365 -45.315            0.003      7273.147
+                 tke  tke_std  effort  return
+method                                       
+zero           1.063    0.026     0.0 -53.141
+best_constant  0.826    0.029     0.5 -43.784
+     run  seed   tke  tke_std  effort  return  action_time_std  wall_clock_s
+bptt_h25     0 0.853    0.032   0.472 -44.987            0.006      7136.730
+bptt_h50     0 1.041    0.042   0.392 -54.014            0.008      7243.956
+ bptt_h5     0 1.050    0.035   0.002 -52.500            0.001      7121.423
+                 tke  tke_std  effort  return
+method                                       
+zero           1.063    0.026     0.0 -53.141
+best_constant  0.826    0.029     0.5 -43.784
+     run  seed   tke  tke_std  effort  return  action_time_std  wall_clock_s
+     td3     0 0.724    0.019   0.767 -80.110            0.142      2761.768
+     ppo     0 0.755    0.026   0.554 -81.007            0.057      2645.060
+bptt_h10     0 0.763    0.026   0.396 -80.300            0.006     14494.237
+                 tke  tke_std  effort   return
+method                                        
+zero           1.049    0.009     0.0 -104.927
+best_constant  0.711    0.021     0.5  -76.091
+     run  seed   tke  tke_std  effort   return  action_time_std  wall_clock_s
+     td3     0 0.613    0.015   0.885 -140.383            0.130      2766.319
+     ppo     0 0.626    0.016   0.562 -136.399            0.050      2649.432
+bptt_h10     0 0.608    0.009   0.476 -131.071            0.002     13897.629
+                 tke  tke_std  effort   return
+method                                        
+zero           1.036    0.005   0.000 -207.162
+best_constant  0.593    0.013   0.531 -129.242
+              lyapunov_time        ... decorrelation_time     
+                       mean   std  ...               mean  std
+condition                          ...                        
+best_constant          4.99  1.20  ...               8.38  3.3
+zero                   2.40  0.32  ...               3.48  0.4
+
+[2 rows x 6 columns]
+all done Thu Dec  3 08:51:04 EST 2026
